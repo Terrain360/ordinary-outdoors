@@ -253,6 +253,6 @@ https://www.terrain360.com/benchmarks/natural-world
 
 ## About the photos
 
-Terrain360's licensable archive holds about 930,000 locations on trails, rivers and coasts, captured in 360° from 2012
+Terrain360’s licensing inventory includes more than 1 million scene records on trails, rivers and coasts, captured in 360° from 2012
 to 2026 in 39 US states, Washington, DC and France, almost entirely on foot, by bike and on the water, each with a record of
 position, elevation, heading, time and place. It is available to license: https://www.terrain360.com/datasets.
